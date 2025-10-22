@@ -1,1 +1,14 @@
 *.sqlite*
+/node_modules
+/vendor
+.env
+/public/storage
+/storage/*.key
+.idea
+.vscode
+.DS_Store
+npm-debug.log
+yarn-error.log
+docker_after
+docker-compose.yml
+notes.txt
